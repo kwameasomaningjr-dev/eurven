@@ -22,7 +22,15 @@ type Filter = (typeof filters)[number]
 function Brand({ light = false }: { light?: boolean }) {
   return (
     <a className={`brand${light ? ' brand-light' : ''}`} href="#top" aria-label="EURVEN Ghana home">
-      <img className="brand-logo" src="/brand/eurven-ghana.png" alt="EURVEN Ghana" />
+      <img
+        className="brand-logo"
+        src="/brand/eurven-ghana.png"
+        alt="EURVEN Ghana"
+        width={light ? 72 : 62}
+        height={light ? 72 : 62}
+        decoding="async"
+        loading={light ? 'lazy' : 'eager'}
+      />
     </a>
   )
 }
@@ -139,7 +147,14 @@ function App() {
 
             <aside className="hero-photo hero-enter-delayed" aria-label="EURVEN Ghana Greeny GDO eco-compactor">
               <div className="hero-photo-frame">
-                <img src="/images/greenygdo-machine.jpg" alt="EURVEN Ghana Greeny GDO solar eco-compactor" />
+                <img
+                  src="/images/greenygdo-machine.jpg"
+                  alt="EURVEN Ghana Greeny GDO solar eco-compactor"
+                  width={380}
+                  height={507}
+                  fetchPriority="high"
+                  decoding="async"
+                />
                 <div className="hero-photo-caption">
                   <span className="caption-dot" />
                   <span>GREENY GDO · 10 PILOT UNITS</span>
@@ -393,8 +408,8 @@ function App() {
               </a>
               <div className="rollout-card">
                 <div className="rollout-card-badges">
-                  <img src="/brand/ghana-recycling-project.png" alt="Ghana Recycling Project" />
-                  <img src="/brand/bottles-4-cash.png" alt="Bottles 4 Cash" />
+                  <img src="/brand/ghana-recycling-project.png" alt="Ghana Recycling Project" width={48} height={48} loading="lazy" decoding="async" />
+                  <img src="/brand/bottles-4-cash.png" alt="Bottles 4 Cash" width={48} height={48} loading="lazy" decoding="async" />
                 </div>
                 <div className="rollout-card-meta">
                   <span>PILOT DEPLOYMENT</span>
@@ -554,8 +569,8 @@ function App() {
               <Brand light />
               <p>Turning everyday PET recycling into measurable community value across Ghana.</p>
               <div className="footer-initiative">
-                <img src="/brand/ghana-recycling-project.png" alt="Ghana Recycling Project" />
-                <img src="/brand/bottles-4-cash.png" alt="Bottles 4 Cash" />
+                <img src="/brand/ghana-recycling-project.png" alt="Ghana Recycling Project" width={64} height={64} loading="lazy" decoding="async" />
+                <img src="/brand/bottles-4-cash.png" alt="Bottles 4 Cash" width={64} height={64} loading="lazy" decoding="async" />
               </div>
             </div>
 
