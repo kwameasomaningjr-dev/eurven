@@ -40,32 +40,15 @@ function App() {
         <div className="container hero-grid">
           <div className="hero-copy">
             <div className="eyebrow"><span className="eyebrow-dot" /> Ghana Recycling Project <span className="eyebrow-sep">/</span> Pilot phase</div>
-            <h1>Turn plastic<br /><em>into value.</em></h1>
+            <h1>Turn waste<br /><em>into value.</em></h1>
             <p className="hero-lede">A new way to recycle in Ghana. Bring empty PET bottles to a Greeny GDO eco-compactor, help keep our streets and drains clear, and earn rewards through <strong>Bottles 4 Cash.</strong></p>
             <div className="hero-actions"><a className="button button-lime" href="#sites">Find a pilot site <ArrowRight size={17} /></a><a className="button button-outline" href="#partner">Host a machine <ArrowUpRight size={16} /></a></div>
             <div className="hero-note"><span className="note-avatars"><i>G</i><i>♻</i><i>GH</i></span><span>A community-powered pilot<br /><b>Across Accra & Tema</b></span></div>
           </div>
-          <aside className="hero-visual" aria-label="Bottles 4 Cash pilot overview">
-            <div className="machine-topbar">
-              <span className="machine-wordmark">GREENY <b>GDO</b></span>
-              <span className="pilot-phase"><i /> PILOT PHASE</span>
+          <aside className="hero-photo" aria-label="EURVEN Ghana Greeny GDO eco-compactor">
+            <div className="hero-photo-frame">
+              <img src="/images/greenygdo-machine.jpg" alt="EURVEN Ghana Greeny GDO solar eco-compactor" />
             </div>
-            <div className="machine-slot"><span>INSERT EMPTY PET BOTTLES</span><div className="slot-mouth" /></div>
-            <div className="machine-display">
-              <div className="pilot-card-head">
-                <div><span className="pilot-card-kicker">THE RECYCLING LOOP</span><strong>Bottles 4 Cash</strong></div>
-              </div>
-              <div className="pilot-card-content">
-                <div className="pilot-logo-box"><span>DROP · RECYCLE · EARN</span><img src="/brand/bottles-4-cash.png" alt="Bottles 4 Cash logo" /></div>
-                <ol className="pilot-steps">
-                  <li><span className="pilot-step-number">01</span><div><b>Insert</b><small>Empty PET bottles</small></div><ArrowRight size={15} /></li>
-                  <li><span className="pilot-step-number">02</span><div><b>Recycle</b><small>Machine checks & compacts</small></div><ArrowRight size={15} /></li>
-                  <li><span className="pilot-step-number">03</span><div><b>Earn</b><small>Get your reward voucher</small></div><Check size={15} /></li>
-                </ol>
-              </div>
-              <div className="pilot-card-footer"><div className="pilot-total"><strong>10</strong><span>Greeny GDO<br />eco-compactors</span></div><span className="pilot-footer-divider" /><span className="pilot-area"><MapPin size={16} /> Accra & Tema</span></div>
-            </div>
-            <div className="machine-plinth" aria-hidden="true"><span /><span /></div>
           </aside>
         </div>
         <a className="scroll-cue" href="#snapshot"><ArrowDown size={15} /> Scroll to explore</a>
